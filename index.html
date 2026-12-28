@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KEI – Download &amp; Installation</title>
+  <style>
+    :root {
+      --primary: #1b6ca8;
+      --primary-hover: #145382;
+      --bg: #f4f7fa;
+      --card: #ffffff;
+      --text: #1f2937;
+      --muted: #6b7280;
+      --warn-bg: #fffbeb;
+      --warn-border: #f59e0b;
+      --warn-text: #92400e;
+      --border: #e5e7eb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+      padding: 2.25rem;
+      margin-bottom: 1.5rem;
+      border: 1px solid var(--border);
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .badge {
+      display: inline-block;
+      background: #e0f2fe;
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 0.25rem 0.75rem;
+      border-radius: 999px;
+      margin-bottom: 0.75rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 0.5rem;
+      color: #111827;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .download-box {
+      text-align: center;
+      padding: 1.75rem 1rem;
+      background: #f8fafc;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      margin: 1.5rem 0;
+    }
+
+    .btn-download {
+      display: inline-block;
+      background-color: var(--primary);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 1.1rem;
+      font-weight: 600;
+      padding: 0.9rem 2rem;
+      border-radius: 8px;
+      transition: background-color 0.2s ease, transform 0.1s ease;
+      box-shadow: 0 3px 10px rgba(27, 108, 168, 0.25);
+    }
+
+    .btn-download:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .btn-download:active {
+      transform: translateY(1px);
+    }
+
+    .meta {
+      margin-top: 0.75rem;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .smartscreen-box {
+      background-color: var(--warn-bg);
+      border-left: 5px solid var(--warn-border);
+      border-radius: 8px;
+      padding: 1.25rem 1.4rem;
+      margin: 1.5rem 0;
+      color: var(--warn-text);
+    }
+
+    .smartscreen-box h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.4rem;
+      color: #78350f;
+    }
+
+    .smartscreen-box ol {
+      margin-left: 1.25rem;
+      margin-top: 0.5rem;
+    }
+
+    .smartscreen-box li {
+      margin-bottom: 0.25rem;
+    }
+
+    h2 {
+      font-size: 1.3rem;
+      margin-bottom: 1rem;
+      color: #111827;
+    }
+
+    .steps {
+      list-style: none;
+      counter-reset: step-counter;
+    }
+
+    .steps li {
+      counter-increment: step-counter;
+      position: relative;
+      padding-left: 2.6rem;
+      margin-bottom: 1.1rem;
+    }
+
+    .steps li::before {
+      content: counter(step-counter);
+      position: absolute;
+      left: 0;
+      top: 0.1rem;
+      width: 1.85rem;
+      height: 1.85rem;
+      background: var(--primary);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.95rem;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 1.5rem;
+    }
+
+    code {
+      background: rgba(0, 0, 0, 0.06);
+      padding: 0.1rem 0.35rem;
+      border-radius: 4px;
+      font-family: Consolas, monospace;
+      font-size: 0.92em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <header>
+        <span class="badge">Offizieller Download · Windows 10 / 11</span>
+        <h1>KEI – Software für Kindertagesstätten</h1>
+        <p class="subtitle">Aktuelle Installationsdatei herunterladen und in wenigen Minuten einrichten</p>
+      </header>
+
+      <div class="download-box">
+        <a class="btn-download" href="https://github.com">
+          ⬇ KEI Setup herunterladen (Setup_Kei.exe)
+        </a>
+        <div class="meta">
+          Systemvoraussetzung: Windows 10 oder Windows 11 (64-Bit / 32-Bit) · Kostenlose Installation
+        </div>
+      </div>
+
+      <div class="smartscreen-box">
+        <h3>Wichtiger Hinweis zu Windows SmartScreen („Der Computer wurde geschützt“)</h3>
+        <p>
+          Da KEI eine spezialisierte Fachanwendung außerhalb des Microsoft Stores ist, zeigt Windows beim ersten
+          Ausführen von <code>Setup_Kei.exe</code> eventuell eine blaue Schutzmeldung an. Das ist normal und unbedenklich.
+        </p>
+        <ol>
+          <li>Klicken Sie im blauen Windows-Fenster auf den Link <strong>„Weitere Informationen“</strong>.</li>
+          <li>Klicken Sie anschließend unten auf den Button <strong>„Trotzdem ausführen“</strong>.</li>
+          <li>Folgen Sie danach dem Installationsassistenten.</li>
+        </ol>
+      </div>
+
+      <h2>So starten Sie nach dem Download</h2>
+      <ol class="steps">
+        <li>
+          <strong>Installation durchführen:</strong> Starten Sie die heruntergeladene Datei <code>Setup_Kei.exe</code> und schließen Sie die Installation ab.
+        </li>
+        <li>
+          <strong>USB-Stick einstecken:</strong> Stecken Sie Ihren persönlichen Sicherheits-Stick <code>SECURE_KEI</code> an Ihren PC an.
+        </li>
+        <li>
+          <strong>Lizenz anfordern:</strong> Starten Sie KEI. Im Startfenster erscheint Ihre individuelle System-ID – senden Sie diese bequem per Klick auf <em>„Anfrage senden“</em> ab.
+        </li>
+        <li>
+          <strong>Freischalten:</strong> Nach Erhalt Ihrer persönlichen Lizenzdatei <code>kei.lic</code> wählen Sie diese im Startfenster aus – KEI ist danach sofort einsatzbereit.
+        </li>
+      </ol>
+    </div>
+
+    <footer>
+      &copy; 2026 Christoph Frank · KEI Kita-Verwaltung
+    </footer>
+  </div>
+</body>
+</html>
